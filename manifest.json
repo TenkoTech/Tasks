@@ -1,0 +1,117 @@
+{
+  "id": "tenko.workspace.tasks",
+  "name": "Tasks",
+  "version": "0.20.0",
+  "description": "Choose the Task Timeline layout, date shortcuts and task card details.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "workspace": {
+      "widget": "view",
+      "surface": "tasks",
+      "sources": [
+        "tasks",
+        "metadata"
+      ]
+    },
+    "widgets": [
+      {
+        "id": "view",
+        "label": "Tasks",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ],
+        "size": {
+          "width": 670,
+          "height": 500
+        }
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "editor-view",
+          "type": "select",
+          "label": "Timeline and card layout",
+          "description": "Standard is Tenko's own Task Timeline and Task card. Lanes shows compact status lanes with priority and due date, and cards with tags first, only Scheduling and no Mark complete. A personal copy can reorder parts and choose lanes, details and pills.",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Standard"
+            },
+            {
+              "value": "lanes",
+              "label": "Lanes"
+            }
+          ]
+        },
+        {
+          "id": "card",
+          "type": "select",
+          "label": "Details on Task cards",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All fields and record history"
+            },
+            {
+              "value": "focus",
+              "label": "Focus on status, priority and dates"
+            },
+            {
+              "value": "planning",
+              "label": "Planning and recurrence"
+            },
+            {
+              "value": "triage",
+              "label": "Triage with tags and properties"
+            }
+          ]
+        },
+        {
+          "id": "window-days",
+          "type": "number",
+          "label": "Task Timeline shortcut in days",
+          "default": 30,
+          "min": 7,
+          "max": 730,
+          "integer": true,
+          "step": 1
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "tasks",
+      "description": "Find tasks, review deadlines, create a task or propose a change to a task or subtask.",
+      "keywords": [
+        "task",
+        "tasks",
+        "to-do",
+        "todo",
+        "subtask",
+        "task timeline",
+        "due date",
+        "complete a task"
+      ],
+      "domains": [
+        "tasks",
+        "navigation"
+      ],
+      "starters": [
+        "tasks.schedule-overview",
+        "tasks.search",
+        "tasks.propose-create",
+        "tasks.get",
+        "tasks.propose-patch"
+      ]
+    }
+  }
+}

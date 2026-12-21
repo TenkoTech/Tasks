@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.workspace.tasks",
+  "tag": "v0.20.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8589,
+      "sha256": "f168d3f8a7477b2dd4642e5e02d95839c45517c7686d5a3d9308ee085a213f3b"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 214,
+      "sha256": "a9940518d76e8069767a20330281a93b6c7f5417f139fb0149845430e2d442ff"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2238,
+      "sha256": "56e4392568d19e6f8291144b158b16b40cfd2caf704ec87afefd357a632b00ec"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2930,
+      "sha256": "0e836df92de6dddf83ca122674a25ada317d779c8b70ddd10acc8b364ba5e34d"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 148,
+      "sha256": "826907f57dd6c29fa371e7ba34f990144c40568654262017c31a80bc195cd703"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 41864,
+      "sha256": "75a1e66de8ef3650f079fdb1c3e4d0383c5d82f305571fc164d5495ec8c4e195"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 5271,
+      "sha256": "d395c61a67c24347e375e1b37afd4a399b5ad0857955b7fff0b5596523b0d694"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "37c9e6122371b96fc536f5c1d9bff5b60d809fef0fe646e34f2788265e0809fe.json",
+      "bytes": 63973,
+      "sha256": "37c9e6122371b96fc536f5c1d9bff5b60d809fef0fe646e34f2788265e0809fe"
+    },
+    {
+      "path": "tenko.workspace.tasks-0.20.0.tar.gz",
+      "bytes": 91362,
+      "sha256": "a0ebe1ca800785027e27d068498e8d51212d59e2b064012b5508811821baae0e"
+    }
+  ]
+}
