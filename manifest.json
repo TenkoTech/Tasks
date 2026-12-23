@@ -1,9 +1,26 @@
 {
   "id": "tenko.workspace.tasks",
   "name": "Tasks",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "description": "Choose the Task Timeline layout, date shortcuts and task card details.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "view.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault",
+      "tasks"
+    ],
+    "optional": [
+      "metadata",
+      "undo",
+      "sync"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
